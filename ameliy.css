@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-family: Arial, sans-serif;
+}
+
+/* BOX */
+.box {
+    width: 320px;
+    padding: 30px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    text-align: center;
+    transition: transform 1s, box-shadow 0.5s;
+}
+
+/* Hover effekti */
+.box:hover {
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+    transform: scale(1.03);
+}
+
+/* Aylanish animatsiyasi */
+.rotate {
+    transform: rotateY(360deg);
+}
+
+/* Inputlar */
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    outline: none;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+/* Input focus */
+input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 10px #667eea;
+}
+
+/* Tugmalar joylashuvi */
+.actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+/* Parol unutilgan */
+.forgot {
+    color: #ff4d6d;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.forgot:hover {
+    text-decoration: underline;
+    color: #ff1e4d;
+}
+
+/* Send tugma */
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(45deg, #36d1dc, #5b86e5);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+/* Hover effekti */
+button:hover {
+    transform: scale(1.1);
+    background: linear-gradient(45deg, #ff7eb3, #ff758c);
+}
+
+/* Tugma bosilganda */
+button:active {
+    transform: scale(0.95);
+}
+
+/* Silliq chiqish animatsiyasi */
+.box {
+    animation: fadeIn 1s ease;
+}
+
+/* Fade animatsiya */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
